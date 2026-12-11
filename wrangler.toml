@@ -1,0 +1,15 @@
+name = "yuming"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+# KV 命名空间 yuming
+[[kv_namespaces]]
+binding = "DOMAIN_MONITOR"
+id = "a0aa08405b4849859042f93c7e7e181e"
+
+[vars]
+TIMEZONE = "Asia/Shanghai"
+
+# 每小时运行一次：到期检查在静默时段结束后会自动补发，汇总报告按星期/日期判断
+[triggers]
+crons = ["0 * * * *"]
